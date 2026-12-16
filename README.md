@@ -22,6 +22,20 @@
 
 ---
 
+## 🔎 START HERE — ANALYTICS PROJECTS
+
+If you're reviewing my work for **Data Analyst / Business Intelligence** opportunities, these are the best places to start:
+
+| Project | What it demonstrates |
+|:---|:---|
+| [E-Commerce Intelligence Platform](https://github.com/arpitaengineer08-source/ecommerce-intelligence-platform) | End-to-end analytics, customer segmentation, cohorts, churn-risk analysis and business reporting |
+| [OLA Ride Insights](https://github.com/arpitaengineer08-source/ola-ride-insights) | 103K ride bookings, SQL business analysis, KPI dashboards and automated Python testing |
+| [Tourism Experience Analytics](https://github.com/arpitaengineer08-source/Tourism-Experience-Analytics) | Tourism data preparation, exploratory analysis, prediction and recommendation workflows |
+
+**More context:** [Portfolio website](https://arpita-portfolio-zco2.onrender.com/) · [All repositories](https://github.com/arpitaengineer08-source?tab=repositories)
+
+---
+
 ## 👩🏻‍💻 ABOUT ME
 
 <table>
