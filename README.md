@@ -22,20 +22,6 @@
 
 ---
 
-## 🔎 START HERE — ANALYTICS PROJECTS
-
-If you're reviewing my work for **Data Analyst / Business Intelligence** opportunities, these are the best places to start:
-
-| Project | What it demonstrates |
-|:---|:---|
-| [E-Commerce Intelligence Platform](https://github.com/arpitaengineer08-source/ecommerce-intelligence-platform) | End-to-end analytics, customer segmentation, cohorts, churn-risk analysis and business reporting |
-| [OLA Ride Insights](https://github.com/arpitaengineer08-source/ola-ride-insights) | 103K ride bookings, SQL business analysis, KPI dashboards and automated Python testing |
-| [Tourism Experience Analytics](https://github.com/arpitaengineer08-source/Tourism-Experience-Analytics) | Tourism data preparation, exploratory analysis, prediction and recommendation workflows |
-
-**More context:** [Portfolio website](https://arpita-portfolio-zco2.onrender.com/) · [All repositories](https://github.com/arpitaengineer08-source?tab=repositories)
-
----
-
 ## 👩🏻‍💻 ABOUT ME
 
 <table>
@@ -71,21 +57,6 @@ I enjoy working across the analytics lifecycle — from cleaning and exploring d
 </td>
 </tr>
 </table>
-
----
-
-## 🎯 DATA ANALYST ROLE FOCUS
-
-I'm primarily interested in **Data Analyst, Business Analyst and Business Intelligence** opportunities, where I can combine analytical problem-solving with clear business communication.
-
-| What I bring | Practical toolkit |
-|:---|:---|
-| Data preparation & exploration | Python, Pandas, NumPy, Excel |
-| Querying & analysis | SQL, SQLite, business questions, KPI analysis |
-| Reporting & visualisation | Power BI, Plotly, Streamlit |
-| Analytical problem-solving | EDA, segmentation, trend analysis, forecasting fundamentals |
-
-**Explore my work:** [Portfolio](https://arpita-portfolio-zco2.onrender.com/) · [GitHub repositories](https://github.com/arpitaengineer08-source?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arpita-sharma-9a1a381b7/)
 
 ---
 
@@ -240,19 +211,6 @@ A team-built interview practice application with a 28-question bank, structured 
 
 ---
 
-## 🏅 GITHUB ACHIEVEMENTS
-
-<p align="center">
-  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2F80ED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pull Shark achievement"/></a>
-  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/YOLO-Earned-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub YOLO achievement"/></a>
-</p>
-
-<p align="center">
-  <sub>Two GitHub profile achievements earned through merged pull requests and repository contributions.</sub>
-</p>
-
----
-
 ## 🏆 ACHIEVEMENTS & LEADERSHIP
 
 <table>
@@ -283,6 +241,7 @@ Supporting technical learning and collaboration through AI/development workshops
 ## 📈 GITHUB ACTIVITY
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arpitaengineer08-source&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaengineer08-source&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages"/>
 </p>
 
