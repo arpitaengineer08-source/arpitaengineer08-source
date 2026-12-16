@@ -102,18 +102,22 @@ for frame in range(frame_count):
             fill = palette.get(day["contributionLevel"], "#172033")
             draw.rounded_rectangle((xx, yy, xx+cell, yy+cell), radius=2, fill=fill)
 
-    # High-contrast electric-blue race lane, visible against the pink heatmap.
-    route = [(p[0], p[1]) for p in points]
-    if len(route) > 1:
-        draw.line(route, fill="#00D9FF", width=16, joint="curve")
-        draw.line(route, fill="#173B8F", width=10, joint="curve")
-        draw.line(route, fill="#FFFFFF", width=3, joint="curve")
-        # Small cyan markers reinforce the racing line.
-        for marker_i in range(0, len(route), 3):
-            mx, my = route[marker_i]
-            draw.ellipse((mx-2, my-2, mx+2, my+2), fill="#B9F6FF")
-    draw.ellipse((x-10, y-10, x+10, y+10), outline="#ff4fa3", width=3)
-
+    # Restore the original smooth grey F1 circuit with white lane line and gold markers.
+    # The calendar heatmap remains driven by real contribution data.
+    track_points = []
+    for point_i in range(len(points)):
+        tx = grid_x + (grid_w * point_i / max(1, len(points)-1))
+        ty = grid_y + (rows - 1) * step / 2 + math.sin(point_i / 4.0) * 16
+        track_points.append((tx, ty))
+    x, y = track_points[idx]
+    next_x, next_y = track_points[min(idx+1, len(track_points)-1)]
+    angle = math.atan2(next_y-y, next_x-x)
+    if len(track_points) > 1:
+        draw.line(track_points, fill="#4b5563", width=18, joint="curve")
+        draw.line(track_points, fill="#f8fafc", width=2, joint="curve")
+        for marker_i in range(0, len(track_points), 4):
+            mx, my = track_points[marker_i]
+            draw.ellipse((mx-2, my-2, mx+2, my+2), fill="#ffcc66")
     car = Image.new("RGBA", (48, 28), (0,0,0,0))
     cd = ImageDraw.Draw(car)
     cd.rounded_rectangle((4, 7, 44, 21), radius=6, fill="#f43f5e", outline="#ffffff", width=2)
