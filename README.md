@@ -60,6 +60,21 @@ I enjoy working across the analytics lifecycle — from cleaning and exploring d
 
 ---
 
+## 🎯 DATA ANALYST ROLE FOCUS
+
+I'm primarily interested in **Data Analyst, Business Analyst and Business Intelligence** opportunities, where I can combine analytical problem-solving with clear business communication.
+
+| What I bring | Practical toolkit |
+|:---|:---|
+| Data preparation & exploration | Python, Pandas, NumPy, Excel |
+| Querying & analysis | SQL, SQLite, business questions, KPI analysis |
+| Reporting & visualisation | Power BI, Plotly, Streamlit |
+| Analytical problem-solving | EDA, segmentation, trend analysis, forecasting fundamentals |
+
+**Explore my work:** [Portfolio](https://arpita-portfolio-zco2.onrender.com/) · [GitHub repositories](https://github.com/arpitaengineer08-source?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arpita-sharma-9a1a381b7/)
+
+---
+
 ## 📌 WHAT I'M FOCUSED ON
 
 <table>
