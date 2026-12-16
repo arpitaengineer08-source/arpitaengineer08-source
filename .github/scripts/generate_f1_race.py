@@ -102,16 +102,16 @@ for frame in range(frame_count):
             fill = palette.get(day["contributionLevel"], "#172033")
             draw.rounded_rectangle((xx, yy, xx+cell, yy+cell), radius=2, fill=fill)
 
-    # Draw a clearly visible full-length race lane over the real calendar path.
-    # A dark asphalt ribbon and bright centre stripe keep the track visible on pink tiles.
+    # High-contrast electric-blue race lane, visible against the pink heatmap.
     route = [(p[0], p[1]) for p in points]
     if len(route) > 1:
-        draw.line(route, fill="#202638", width=10, joint="curve")
-        draw.line(route, fill="#f8fafc", width=2, joint="curve")
-        # Pink edge markers make the racing route fit the profile's colour palette.
+        draw.line(route, fill="#00D9FF", width=16, joint="curve")
+        draw.line(route, fill="#173B8F", width=10, joint="curve")
+        draw.line(route, fill="#FFFFFF", width=3, joint="curve")
+        # Small cyan markers reinforce the racing line.
         for marker_i in range(0, len(route), 3):
             mx, my = route[marker_i]
-            draw.ellipse((mx-2, my-2, mx+2, my+2), fill="#ff4fa3")
+            draw.ellipse((mx-2, my-2, mx+2, my+2), fill="#B9F6FF")
     draw.ellipse((x-10, y-10, x+10, y+10), outline="#ff4fa3", width=3)
 
     car = Image.new("RGBA", (48, 28), (0,0,0,0))
