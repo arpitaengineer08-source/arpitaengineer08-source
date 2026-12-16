@@ -100,7 +100,7 @@ repo_names = [
 ]
 total = calendar["totalContributions"]
 frames = []
-frame_count = 48
+frame_count = 60
 
 for frame in range(frame_count):
     idx = round(frame * (len(day_points) - 1) / max(1, frame_count - 1))
@@ -132,17 +132,24 @@ for frame in range(frame_count):
             mx, my = track_points[marker_i]
             draw.ellipse((mx - 2, my - 2, mx + 2, my + 2), fill="#ffcc66")
 
-    # Original red F1 car with white wings, cyan cockpit and black tyres.
-    car = Image.new("RGBA", (54, 30), (0, 0, 0, 0))
+    # Detailed top-down F1 car: pointed nose, front/rear wings, cockpit and four tyres.
+    car = Image.new("RGBA", (76, 38), (0, 0, 0, 0))
     cd = ImageDraw.Draw(car)
-    cd.rounded_rectangle((4, 7, 50, 23), radius=7, fill="#f43f5e", outline="#ffffff", width=2)
-    cd.rounded_rectangle((17, 9, 36, 21), radius=4, fill="#a5e8ff")
-    cd.rectangle((0, 5, 8, 25), fill="#f8fafc")
-    cd.rectangle((46, 5, 54, 25), fill="#f8fafc")
-    cd.ellipse((9, 3, 17, 9), fill="#111827")
-    cd.ellipse((37, 3, 45, 9), fill="#111827")
-    cd.ellipse((9, 21, 17, 27), fill="#111827")
-    cd.ellipse((37, 21, 45, 27), fill="#111827")
+    # Tyres first, so the chassis sits cleanly over them.
+    for tx, ty in [(15, 2), (15, 27), (48, 2), (48, 27)]:
+        cd.rounded_rectangle((tx, ty, tx + 12, ty + 9), radius=3, fill="#090d16", outline="#64748b", width=1)
+    # Rear wing and central body.
+    cd.rounded_rectangle((5, 5, 17, 32), radius=3, fill="#e11d48", outline="#f8fafc", width=1)
+    cd.polygon([(13, 9), (52, 12), (70, 17), (52, 22), (13, 28)], fill="#f43f5e", outline="#ffffff")
+    # Side pods and front wing.
+    cd.rounded_rectangle((28, 8, 48, 29), radius=6, fill="#fb315b", outline="#fecdd3", width=1)
+    cd.polygon([(65, 13), (75, 10), (75, 24), (65, 21)], fill="#f8fafc", outline="#94a3b8")
+    # Driver cockpit / halo.
+    cd.ellipse((36, 12, 49, 25), fill="#0f172a", outline="#e2e8f0", width=1)
+    cd.ellipse((39, 14, 46, 22), fill="#7dd3fc")
+    cd.line((34, 11, 51, 26), fill="#e2e8f0", width=2)
+    # Small racing number detail.
+    cd.text((20, 14), "8", fill="#fff1f2")
     rotated = car.rotate(-math.degrees(angle), resample=Image.Resampling.BICUBIC, expand=True)
     im.paste(rotated, (int(x - rotated.width / 2), int(y - rotated.height / 2)), rotated)
 
@@ -155,5 +162,5 @@ for frame in range(frame_count):
     draw.text((36, 279), f"{current_day['date']}  •  {current_day['contributionCount']} contributions", font=small_font, fill="#cbd5e1")
     frames.append(im)
 
-frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=100, loop=0, optimize=True)
+frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=135, loop=0, optimize=True)
 print(f"Rendered {len(frames)} frames from {len(days)} real GitHub contribution days; total={total}")
