@@ -60,6 +60,21 @@ I enjoy working across the analytics lifecycle — from cleaning and exploring d
 
 ---
 
+## 🎯 DATA ANALYST ROLE FOCUS
+
+I'm primarily interested in **Data Analyst, Business Analyst and Business Intelligence** opportunities, where I can combine analytical problem-solving with clear business communication.
+
+| What I bring | Practical toolkit |
+|:---|:---|
+| Data preparation & exploration | Python, Pandas, NumPy, Excel |
+| Querying & analysis | SQL, SQLite, business questions, KPI analysis |
+| Reporting & visualisation | Power BI, Plotly, Streamlit |
+| Analytical problem-solving | EDA, segmentation, trend analysis, forecasting fundamentals |
+
+**Explore my work:** [Portfolio](https://arpita-portfolio-zco2.onrender.com/) · [GitHub repositories](https://github.com/arpitaengineer08-source?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arpita-sharma-9a1a381b7/)
+
+---
+
 ## 📌 WHAT I'M FOCUSED ON
 
 <table>
@@ -207,6 +222,19 @@ A team-built interview practice application with a 28-question bank, structured 
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+</p>
+
+---
+
+## 🏅 GITHUB ACHIEVEMENTS
+
+<p align="center">
+  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2F80ED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pull Shark achievement"/></a>
+  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/YOLO-Earned-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub YOLO achievement"/></a>
+</p>
+
+<p align="center">
+  <sub>Two GitHub profile achievements earned through merged pull requests and repository contributions.</sub>
 </p>
 
 ---
