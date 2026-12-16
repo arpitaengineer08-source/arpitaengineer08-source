@@ -255,7 +255,7 @@ Supporting technical learning and collaboration through AI/development workshops
 
 ### 🏎️ ARPITA'S GITHUB GRAND PRIX
 
-<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif" width="100%" alt="Animated F1 car racing across a GitHub-inspired contribution circuit"/>
+<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif?v=08637ab" width="100%" alt="Animated F1 car racing across a GitHub-inspired contribution circuit"/>
 
 <sub>Full throttle on projects, pit stops at every milestone. 🏁</sub>
 
