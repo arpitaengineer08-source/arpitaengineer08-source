@@ -22,14 +22,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install Pillow
-        run: python -m pip install Pillow
-      - name: Generate F1 race GIF
+      - name: Install dependencies
+        run: python -m pip install Pillow requests
+      - name: Generate F1 animation from live GitHub contribution data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/generate_f1_race.py
       - name: Commit animation
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/f1-github-race.gif
-          git diff --cached --quiet || git commit -m "Update F1 GitHub race animation"
+          git diff --cached --quiet || git commit -m "Update F1 race using real GitHub contribution data"
           git push
