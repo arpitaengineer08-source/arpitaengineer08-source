@@ -44,12 +44,14 @@ days = [day for week in weeks for day in week["contributionDays"]]
 if not days:
     raise RuntimeError("GitHub returned an empty contribution calendar; refusing to create a fake animation.")
 
+# Match the pink contribution chart shown below the animation in the profile README.
+# Inactive days stay light; higher real contribution levels become progressively deeper pink.
 palette = {
-    "NONE": "#172033",
-    "FIRST_QUARTILE": "#174b43",
-    "SECOND_QUARTILE": "#16785f",
-    "THIRD_QUARTILE": "#20a879",
-    "FOURTH_QUARTILE": "#8cf0b5",
+    "NONE": "#ebedf0",
+    "FIRST_QUARTILE": "#ffb3d9",
+    "SECOND_QUARTILE": "#ff80bf",
+    "THIRD_QUARTILE": "#f5539e",
+    "FOURTH_QUARTILE": "#c92a78",
 }
 def font(size, bold=False):
     candidates = [
