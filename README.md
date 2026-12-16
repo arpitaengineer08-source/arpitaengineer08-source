@@ -241,15 +241,16 @@ Supporting technical learning and collaboration through AI/development workshops
 ## 📈 GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arpitaengineer08-source&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaengineer08-source&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com/?user=arpitaengineer08-source&theme=radical&hide_border=true" height="165" alt="GitHub contribution streak"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=arpitaengineer08-source&theme=radical&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://img.shields.io/github/followers/arpitaengineer08-source?style=for-the-badge&logo=github&color=FF4081&labelColor=1a1b27" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/arpitaengineer08-source?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=8b5cf6&labelColor=1a1b27" alt="GitHub stars"/>
+  <img src="https://img.shields.io/badge/Focus-Data%20%26%20Analytics-00D9A3?style=for-the-badge" alt="Data and analytics focus"/>
 </p>
 
-<p align="center">
 <div align="center">
 
 ### 🏎️ ARPITA'S GITHUB GRAND PRIX
@@ -258,15 +259,11 @@ Supporting technical learning and collaboration through AI/development workshops
 
 <sub>Full throttle on projects, pit stops at every milestone. 🏁</sub>
 
+<br/>
+
+<img src="https://ghchart.rshah.org/FF4081/arpitaengineer08-source" alt="GitHub contribution graph" width="90%"/>
+
 </div>
-
-  <img src="https://ghchart.rshah.org/FF4081/arpitaengineer08-source" alt="GitHub contribution graph" width="90%"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/arpitaengineer08-source?style=for-the-badge&logo=github&color=FF4081&labelColor=1a1b27" alt="GitHub followers"/>
-  <img src="https://komarev.com/ghpvc/?username=arpitaengineer08-source&label=Profile%20Views&color=00D9A3&style=for-the-badge" alt="Profile views"/>
-</p>
 
 ---
 
