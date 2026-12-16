@@ -211,6 +211,19 @@ A team-built interview practice application with a 28-question bank, structured 
 
 ---
 
+## 🏅 GITHUB ACHIEVEMENTS
+
+<p align="center">
+  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2F80ED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pull Shark achievement"/></a>
+  <a href="https://github.com/arpitaengineer08-source?tab=achievements"><img src="https://img.shields.io/badge/YOLO-Earned-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub YOLO achievement"/></a>
+</p>
+
+<p align="center">
+  <sub>Two GitHub profile achievements earned through merged pull requests and repository contributions.</sub>
+</p>
+
+---
+
 ## 🏆 ACHIEVEMENTS & LEADERSHIP
 
 <table>
