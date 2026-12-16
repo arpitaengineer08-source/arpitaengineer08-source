@@ -1,0 +1,45 @@
+name: F1 Contribution Race
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    paths:
+      - ".github/workflows/f1-contribution-race.yml"
+      - "scripts/generate_f1_race.py"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-race:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install Pillow requests
+
+      - name: Generate animated contribution race
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_f1_race.py
+
+      - name: Commit updated race animation
+        run: |
+          if git diff --quiet -- assets/f1-contribution-race.gif; then
+            echo "Race animation is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/f1-contribution-race.gif
+          git commit -m "chore: refresh F1 contribution race animation"
+          git push
