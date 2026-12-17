@@ -1,102 +1,35 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,27,30&height=250&section=header&text=ARPITA%20SHARMA&fontSize=65&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Turning%20Data%20Into%20Decisions%20%E2%9C%A8&descAlignY=60&descAlign=50&descSize=20" width="100%" alt="Arpita Sharma profile banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:0f766e&height=220&section=header&text=ARPITA%20SHARMA&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20Business%20Intelligence&descAlignY=60&descSize=18" width="100%" alt="Arpita Sharma — Data Analytics and Business Intelligence"/>
 </div>
 
-<p align="center">
-  <strong>📊 Data Analytics | Business Intelligence | Applied Machine Learning</strong><br>
-  Python · SQL · Power BI · Data Storytelling<br>
-  Turning raw data into clear insights, useful dashboards and practical solutions.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arpita-sharma-9a1a381b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:arpitaengineer08@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://arpita-portfolio-zco2.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://leetcode.com/u/arpitasharma02/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://www.hackerrank.com/profile/arpitaengineer08"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-</p>
+**Aspiring Data Analyst | Python · SQL · Power BI · Excel**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arpitaengineer08-source&label=Profile%20Views&color=00D9A3&style=flat" alt="Profile views"/>
-</p>
+I turn raw data into reliable analysis, clear dashboards, and practical business recommendations.
+
+<a href="https://www.linkedin.com/in/arpita-sharma-9a1a381b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://arpita-portfolio-zco2.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-View-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:arpitaengineer08@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-BB001B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/arpitasharma02/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+
+</div>
 
 ---
 
-## 👩🏻‍💻 ABOUT ME
+## 👋 About
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm a **B.Tech Computer Science student specialising in Artificial Intelligence & Data Science at SRM University Delhi-NCR**, graduating in **August 2027**.
 
-### A quick introduction
+- 💼 Data Analytics Intern at **Labmentix** and **Infotact Solutions**
+- 📊 Focused on **Data Analyst, Business Analyst and Business Intelligence** opportunities
+- 🧠 Interested in SQL analysis, KPI design, data quality, dashboarding and applied machine learning
+- 🏆 **Smart India Hackathon 2025 — National Finalist (Hardware Edition)** with Team Vajraa
+- 🌱 Currently strengthening advanced SQL, Power BI, experimentation and business storytelling
 
-I'm a **B.Tech Computer Science student specialising in Data Science & Artificial Intelligence** at SRM University.
+## ⭐ Featured analytics projects
 
-I enjoy working across the analytics lifecycle — from cleaning and exploring data to writing SQL queries, building dashboards and communicating insights.
-
-**What I focus on**
-- Data analysis, KPI tracking and business intelligence
-- Python-based data workflows and SQL analysis
-- Interactive dashboards and data storytelling
-- Applied machine learning and forecasting
-
-</td>
-<td width="42%" valign="top">
-
-### Current snapshot
-
-| | |
-|:---|:---|
-| 🎓 **Education** | B.Tech CSE — Data Science & AI |
-| 🏫 **University** | SRM University |
-| 🎯 **Career focus** | Data Analyst / BI roles |
-| 🧰 **Core tools** | Python, SQL, Power BI |
-| 🏆 **Recognition** | SIH 2025 National Finalist |
-| 🤝 **Community** | AILytics Coding Society |
-
-</td>
-</tr>
-</table>
-
----
-
-## 📌 WHAT I'M FOCUSED ON
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🔭 Building
-- E-Commerce Intelligence Platform
-- VAYU — Air Quality Intelligence
-- Ola Ride Insights
-- AI Mock Interview Coach
-
-</td>
-<td width="33%" valign="top">
-
-### 🌱 Learning
-- Advanced SQL and query optimisation
-- Power BI and data storytelling
-- Predictive modelling and forecasting
-- Deploying useful data applications
-
-</td>
-<td width="33%" valign="top">
-
-### 🤝 Interested in
-- Data Analyst opportunities
-- Business Intelligence projects
-- Analytics and ML internships
-- Open-source collaboration
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 FEATURED PROJECTS
+These are the two projects I want recruiters to explore first.
 
 <table>
 <tr>
@@ -104,197 +37,89 @@ I enjoy working across the analytics lifecycle — from cleaning and exploring d
 
 ### 🛒 E-Commerce Intelligence Platform
 
-An end-to-end analytics workflow covering data preparation, SQL warehouse analysis, customer segmentation, cohort analysis, forecasting and churn-risk scoring.
+**An end-to-end business analytics system** built around the question: what is happening, why is it happening, and what should the business do next?
 
-**Stack:** Python · SQL · DuckDB · Streamlit · Power BI
+- Python ETL and data-quality validation
+- SQL warehouse with raw, staging and star-schema layers
+- **43 documented SQL queries**, including advanced analytics
+- RFM segmentation, cohort retention, forecasting and churn-risk analysis
+- Streamlit dashboard, executive reports and Power BI starter kit
+- **11 automated tests**, including checks against revenue inflation from joins
 
-[Explore repository ↗](https://github.com/arpitaengineer08-source/ecommerce-intelligence-platform)
+**Stack:** Python · SQL · DuckDB · Pandas · Streamlit · Power BI
 
-</td>
-<td width="50%" valign="top">
-
-### 🚕 Ola Ride Insights
-
-Analysis of **103K ride bookings**, with data cleaning, SQL-driven business questions, interactive dashboards, anomaly detection and a what-if impact simulator.
-
-**Stack:** Python · SQL · SQLite · Plotly · Power BI
-
-[Explore repository ↗](https://github.com/arpitaengineer08-source/ola-ride-insights)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌫️ VAYU — Air Quality Intelligence
-
-An air-quality analytics project exploring pollution patterns, forecasting and disruption insights across Delhi-NCR, Haryana and Punjab.
-
-**Stack:** Python · Streamlit · scikit-learn · SQL
-
-[Explore repository ↗](https://github.com/arpitaengineer08-source/vayu-air-intelligence)
+[Repository](https://github.com/arpitaengineer08-source/ecommerce-intelligence-platform) · [Live dashboard](https://ecommerce-intelligence-platform02.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 😊 Social Sentiment Analyser
+### 🧭 Tourism Experience Analytics
 
-A sentiment analysis project designed to handle social-media language, including emojis, hashtags, negation and Hinglish expressions.
+**A data-driven tourism intelligence application** combining exploratory analysis, predictive modelling and personalised recommendations.
 
-**Stack:** Python · scikit-learn · Streamlit · NLP
+- Exploratory analysis and 25 SQL business queries
+- Rating prediction evaluated against simple baselines
+- Visit-mode classification with class-imbalance handling
+- Hybrid recommendation engine evaluated on held-out users
+- Eight-page Streamlit application with business insights
 
-[Explore repository ↗](https://github.com/arpitaengineer08-source/social-sentiment-analyser)
+**Evaluation highlights:** Hybrid recommendations achieved **HitRate@5 of 78.87%** versus **77.39%** for the popularity baseline. The selected rating model achieved **R² of 0.1497**; results and limitations are documented rather than overstated.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Stack:** Python · SQL · SQLite · Pandas · scikit-learn · Streamlit
 
-### 🎬 MovieIQ — Studio Decision Intelligence
-
-A movie analytics dashboard exploring performance, box-office prediction and budget what-if scenarios.
-
-**Stack:** Python · Pandas · Streamlit · Machine Learning
-
-[Explore repository ↗](https://github.com/arpitaengineer08-source/MovieIQ-Studio-Decision-Intelligence)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Mock Interview Coach
-
-A team-built interview practice application with a 28-question bank, structured feedback, local LLM support and a deterministic fallback engine.
-
-**Stack:** React · TypeScript · Express · Ollama
-
-[Explore repository ↗](https://github.com/arpitaengineer08-source/ai-mock-interview-coach)
+[Repository](https://github.com/arpitaengineer08-source/Tourism-Experience-Analytics)
 
 </td>
 </tr>
 </table>
 
----
+## 🧰 Technical skills
 
-## 🧩 TECHNICAL EXPERTISE
+| Area | Tools and methods |
+|---|---|
+| **Programming & analysis** | Python, Pandas, NumPy, exploratory data analysis |
+| **Databases & SQL** | SQL, SQLite, DuckDB, joins, CTEs, window functions, data modelling |
+| **Business intelligence** | Power BI, Excel, KPI tracking, dashboarding, reporting |
+| **Visualisation & apps** | Power BI, Plotly, Streamlit, Matplotlib, Seaborn |
+| **Analytics & ML** | Segmentation, cohort analysis, forecasting, classification, regression, recommendation systems |
+| **Workflow** | Git, GitHub, Jupyter Notebook, VS Code, pytest |
 
-| Domain | Tools & Skills |
-|:---|:---|
-| **Data Analytics** | Python, Pandas, NumPy, SQL, Excel, Exploratory Data Analysis |
-| **Business Intelligence** | Power BI, KPI analysis, dashboards, reporting, data storytelling |
-| **Data Visualisation** | Plotly, Streamlit, dashboard design |
-| **Machine Learning** | scikit-learn, PyTorch, predictive modelling, forecasting |
-| **Computer Vision & NLP** | OpenCV, MediaPipe, text processing, sentiment analysis |
-| **Backend & Databases** | FastAPI, Flask, SQLite, REST APIs |
-| **Core CS** | Data Structures, DBMS, C++ |
+## 🏆 Recognition & experience
 
-### Tools I work with
+- **Smart India Hackathon 2025 — National Finalist, Hardware Edition:** Team Vajraa; contributed to a disaster-response drone prototype focused on emergency supply delivery and autonomous navigation.
+- **Data Analytics Intern — Labmentix**
+- **Data Analytics Intern — Infotact Solutions**
+- **AILytics Coding Society — Coordinator**, SRM University
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" alt="FastAPI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub"/>
-</p>
+## 📈 GitHub activity
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arpitaengineer08-source&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="155" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaengineer08-source&layout=compact&hide_border=true&theme=transparent" height="155" alt="Most used languages"/>
+</div>
 
----
-
-## 🏆 ACHIEVEMENTS & LEADERSHIP
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🥇 Smart India Hackathon 2025
-
-**National Finalist — Hardware Edition**
-
-Represented **Team Vajraa** at GIET University, Gunupur. Worked on a sensor-based disaster-response drone prototype focused on autonomous navigation and emergency supply delivery.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎤 AILytics Coding Society
-
-**Coordinator · SRM University**
-
-Supporting technical learning and collaboration through AI/development workshops, hackathons and student activities.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📈 GITHUB ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaengineer08-source&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages"/>
-  <img src="https://streak-stats.demolab.com/?user=arpitaengineer08-source&theme=radical&hide_border=true" height="165" alt="GitHub contribution streak"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/arpitaengineer08-source?style=for-the-badge&logo=github&color=FF4081&labelColor=1a1b27" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/arpitaengineer08-source?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=8b5cf6&labelColor=1a1b27" alt="GitHub stars"/>
-  <img src="https://img.shields.io/badge/Focus-Data%20%26%20Analytics-00D9A3?style=for-the-badge" alt="Data and analytics focus"/>
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=arpitaengineer08-source&hide_border=true&theme=transparent" height="155" alt="GitHub contribution streak"/>
+  <br/>
+  <img src="https://ghchart.rshah.org/0F766E/arpitaengineer08-source" width="90%" alt="GitHub contribution calendar"/>
+</div>
 
 <div align="center">
 
-### 🏎️ ARPITA'S GITHUB GRAND PRIX
+### 🏎️ Arpita's GitHub Grand Prix
 
-<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif?v=08637ab" width="100%" alt="Animated F1 car racing across a GitHub-inspired contribution circuit"/>
-
-<sub>Full throttle on projects, pit stops at every milestone. 🏁</sub>
-
-<br/>
-
-<img src="https://ghchart.rshah.org/FF4081/arpitaengineer08-source" alt="GitHub contribution graph" width="90%"/>
+<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif?v=08637ab" width="100%" alt="F1 car animation across a GitHub-inspired contribution track"/>
 
 </div>
 
----
+## 🤝 Let's connect
 
-## 💭 MY APPROACH
-
-<div align="center">
-
-### “Good analysis isn't about the fanciest model — it's about an answer someone can actually act on.”
-
-**Clarity over complexity · Curiosity over assumptions · Impact over buzzwords**
-
-</div>
-
----
-
-## 🤝 LET'S CONNECT
-
-<p align="center">
-  I'm open to connecting with people working in data analytics, business intelligence, applied ML and open-source projects.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/arpita-sharma-9a1a381b7/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:arpitaengineer08@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://arpita-portfolio-zco2.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Explore-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-</p>
+I'm open to **Data Analyst, Business Analyst, BI and analytics internship opportunities**, as well as meaningful collaborations on data projects.
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,27,30&height=150&section=footer" width="100%" alt="Footer banner"/>
-
-<sub>Made with 💜 by Arpita Sharma · Powered by curiosity, coffee and clean data ☕✨</sub>
-
+  <a href="https://www.linkedin.com/in/arpita-sharma-9a1a381b7/">LinkedIn</a> ·
+  <a href="https://arpita-portfolio-zco2.onrender.com/">Portfolio</a> ·
+  <a href="mailto:arpitaengineer08@gmail.com">Email</a>
+  <br/><br/>
+  <sub>Built with curiosity, careful analysis and a focus on useful outcomes.</sub>
 </div>
