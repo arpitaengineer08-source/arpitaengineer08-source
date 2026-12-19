@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/f1-github-race.gif
+          git add assets/f1-github-race.gif assets/pink-contribution-calendar.png
           git diff --cached --quiet || git commit -m "Update F1 race using real GitHub contribution data"
           git push
