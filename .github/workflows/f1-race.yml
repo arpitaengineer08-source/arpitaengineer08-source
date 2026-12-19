@@ -1,4 +1,5 @@
 name: F1 GitHub Race Animation
+# Keeps the pink heatmap and F1 GIF on the exact same rolling 365-day data.
 
 on:
   workflow_dispatch:
