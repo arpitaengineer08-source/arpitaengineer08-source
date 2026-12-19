@@ -1,5 +1,5 @@
 name: F1 GitHub Race Animation
-# Keeps the pink heatmap and F1 GIF on the exact same rolling 365-day data.
+# Single scheduled workflow for the README-linked F1 GIF and pink contribution calendar.
 
 on:
   workflow_dispatch:
@@ -7,8 +7,12 @@ on:
     - cron: "17 4 * * 1"
   push:
     paths:
-      - "scripts/generate_f1_race.py"
+      - ".github/scripts/generate_f1_race.py"
       - ".github/workflows/f1-race.yml"
+
+concurrency:
+  group: f1-contribution-visuals
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -25,15 +29,15 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: python -m pip install Pillow requests
-      - name: Generate F1 animation from live GitHub contribution data
+      - name: Generate F1 animation and matching contribution calendar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_f1_race.py
-      - name: Commit animation
+        run: python .github/scripts/generate_f1_race.py
+      - name: Commit animation and matching calendar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/f1-github-race.gif assets/pink-contribution-calendar.png
-          git diff --cached --quiet || git commit -m "Update F1 race using real GitHub contribution data"
+          git diff --cached --quiet || git commit -m "Update F1 race and aligned contribution calendar"
           git pull --rebase origin main
           git push
