@@ -11,7 +11,12 @@ OUT = "assets/f1-github-race.gif"
 os.makedirs("assets", exist_ok=True)
 
 today = datetime.datetime.now(datetime.timezone.utc).date()
-start = today - datetime.timedelta(days=363)
+calendar_year = today.year
+year_start = datetime.date(calendar_year, 1, 1)
+year_end = datetime.date(calendar_year, 12, 31)
+# Query complete Monday-to-Sunday columns for the selected calendar year.
+start = year_start - datetime.timedelta(days=year_start.weekday())
+end = year_end + datetime.timedelta(days=6 - year_end.weekday())
 query = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -32,7 +37,7 @@ response = requests.post(
     json={"query": query, "variables": {
         "login": USER,
         "from": f"{start.isoformat()}T00:00:00Z",
-        "to": f"{today.isoformat()}T23:59:59Z"
+        "to": f"{end.isoformat()}T23:59:59Z"
     }},
     timeout=30,
 )
@@ -43,6 +48,13 @@ if payload.get("errors") or not payload.get("data", {}).get("user"):
 
 calendar = payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 weeks = calendar["weeks"]
+# Keep the full 53-week calendar grid, but blank dates outside the selected year.
+for week in weeks:
+    for day in week["contributionDays"]:
+        day_date = datetime.date.fromisoformat(day["date"])
+        if not (year_start <= day_date <= year_end):
+            day["contributionCount"] = 0
+            day["contributionLevel"] = "NONE"
 days = [day for week in weeks for day in week["contributionDays"]]
 if not days:
     raise RuntimeError("GitHub returned an empty contribution calendar.")
@@ -98,9 +110,39 @@ repo_names = [
     "PHONEPE PULSE",
     "MOVIEIQ",
 ]
-total = calendar["totalContributions"]
+total = sum(day["contributionCount"] for day in days)
 frames = []
 frame_count = 72
+
+# Export a static pink heatmap from this exact same calendar for the README.
+PINK_OUT = "assets/pink-contribution-calendar.png"
+heatmap_w = max(900, len(weeks) * 17 + 70)
+heatmap_h = 190
+heatmap = Image.new("RGB", (heatmap_w, heatmap_h), "#0b1020")
+hd = ImageDraw.Draw(heatmap)
+hd.text((28, 14), f"{calendar_year} CONTRIBUTION CALENDAR", font=title_font, fill="#f8fafc")
+month_font = font(10, True)
+month_seen = set()
+for wi, week in enumerate(weeks):
+    for day in week["contributionDays"]:
+        day_date = datetime.date.fromisoformat(day["date"])
+        if day_date.day == 1 and day_date.year == calendar_year:
+            hd.text((grid_x + wi * step - 2, 52), day_date.strftime("%b"), font=month_font, fill="#cbd5e1")
+            month_seen.add((wi, day_date.month))
+            break
+pink_palette = {
+    "NONE": "#171526",
+    "FIRST_QUARTILE": "#57264f",
+    "SECOND_QUARTILE": "#8a3475",
+    "THIRD_QUARTILE": "#c84d9b",
+    "FOURTH_QUARTILE": "#ff91d8",
+}
+for wi, week in enumerate(weeks):
+    for di, day in enumerate(week["contributionDays"]):
+        xx, yy = grid_x + wi * step, 75 + di * step
+        fill = pink_palette.get(day["contributionLevel"], pink_palette["NONE"])
+        hd.rounded_rectangle((xx, yy, xx + cell, yy + cell), radius=2, fill=fill)
+heatmap.save(PINK_OUT, optimize=True)
 
 for frame in range(frame_count):
     idx = round(frame * (len(day_points) - 1) / max(1, frame_count - 1))
@@ -174,4 +216,4 @@ for frame in range(frame_count):
     frames.append(im)
 
 frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=220, loop=0, optimize=True)
-print(f"Rendered {len(frames)} frames from {len(days)} real GitHub contribution days; total={total}")
+print(f"Rendered {len(frames)} frames and {PINK_OUT} from the {calendar_year} calendar ({len(weeks)} weeks / {len(days)} cells); total={total}")
