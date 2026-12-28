@@ -228,9 +228,9 @@ Represented **Team Vajraa** at GIET University, Gunupur. Worked on a sensor-base
 
 ### 🎤 AILytics Coding Society
 
-**Coordinator · SRM University**
+**Incoming President · 2027–28 | SRM University**
 
-Supporting technical learning and collaboration through AI/development workshops, hackathons and student activities.
+Preparing to lead technical learning and collaboration through AI/development workshops, hackathons and student activities.
 
 </td>
 </tr>
