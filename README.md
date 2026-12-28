@@ -277,6 +277,8 @@ Gaining experience through applied data analytics work and project-based learnin
 
 <img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif?v=08637ab" width="100%" alt="Animated F1 car racing across a GitHub-inspired contribution circuit"/>
 
+<img src="https://ghchart.rshah.org/arpitaengineer08-source" width="100%" alt="Live GitHub contribution heatmap in green"/>
+
 <sub>Full throttle on projects, pit stops at every milestone. 🏁</sub>
 
 <br/>
