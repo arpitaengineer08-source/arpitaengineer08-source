@@ -281,7 +281,6 @@ Gaining experience through applied data analytics work and project-based learnin
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/pink-contribution-calendar.png" alt="Pink GitHub contribution calendar generated from the same daily data as the F1 race" width="90%"/>
 
 </div>
 
