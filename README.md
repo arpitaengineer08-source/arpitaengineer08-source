@@ -261,7 +261,7 @@ Gaining experience through applied data analytics work and project-based learnin
 ## 📈 GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaengineer08-source&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arpitaengineer08-source&theme=radical" height="165" alt="Top languages"/>
   <img src="https://streak-stats.demolab.com/?user=arpitaengineer08-source&theme=radical&hide_border=true" height="165" alt="GitHub contribution streak"/>
 </p>
 
