@@ -275,14 +275,13 @@ Gaining experience through applied data analytics work and project-based learnin
 
 ### 🏎️ ARPITA'S GITHUB GRAND PRIX
 
-<img src="https://raw.githubusercontent.com/arpitaengineer08-source/arpitaengineer08-source/main/assets/f1-github-race.gif?v=08637ab" width="100%" alt="Animated F1 car racing across a GitHub-inspired contribution circuit"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arpitaengineer08-source&bg_color=1a1b27&color=ffffff&line=ff4081&point=8b5cf6&area=true&hide_border=true" width="100%" alt="Live GitHub contribution activity graph"/>
 
-<img src="https://ghchart.rshah.org/arpitaengineer08-source" width="100%" alt="Live GitHub contribution heatmap in green"/>
+<img src="https://ghchart.rshah.org/arpitaengineer08-source" width="100%" alt="Live GitHub contribution heatmap"/>
 
-<sub>Full throttle on projects, pit stops at every milestone. 🏁</sub>
+<sub>Live activity from GitHub — every contribution moves the graph forward. 🏁</sub>
 
 <br/>
-
 
 </div>
 
